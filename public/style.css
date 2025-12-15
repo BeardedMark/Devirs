@@ -1,0 +1,19 @@
+:root {
+    --color-light: #fff;
+    --color-dark: #000;
+
+    --color-success: #73c991;
+    --color-warning: #dba710;
+    --color-danger: #f88070;
+
+    --color-brand: #7B61FF;
+    --color-accent: #f0c875;
+    --color-prime: #fdfdff;
+    --color-second: #97a2ff;
+    --color-main: #303338;
+    --color-other: #e6f0fc;
+}
+
+body {
+  background: var(--color-prime);
+}

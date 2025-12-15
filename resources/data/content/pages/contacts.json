@@ -1,0 +1,36 @@
+{
+    "layout": "page",
+    "title": "Devirs — Контакты и сообщество",
+    "description": "Связь для сотрудничества и идей.",
+    "sections": [
+        {
+            "layout": "breadcrumbs",
+            "links": [
+                {
+                    "title": "Devirs",
+                    "url": "/",
+                    "style": "brand"
+                },
+                {
+                    "title": "Контакты",
+                    "url": "/about",
+                    "style": "other"
+                }
+            ]
+        },
+        {
+            "layout": "sections.hero",
+            "title": "Devirs контакты",
+            "description": "Если вы ищете разработчика, партнёра или просто хотите обсудить идею — напишите.",
+            "links": [
+                { "title": "Telegram", "url": "https://t.me/devirs", "style": "brand" },
+                { "title": "Email", "url": "mailto:devirs@proton.me", "style": "other" }
+            ]
+        },
+        {
+            "layout": "sections.default",
+            "title": "Где я нахожусь",
+            "description": "Работаю удалённо. Проекты реализую по всему миру."
+        }
+    ]
+}

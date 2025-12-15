@@ -1,0 +1,87 @@
+{
+    "layout": "page",
+    "title": "Обо мне — Devirs",
+    "description": "Кто я, чем занимаюсь и почему создаю проекты, которые живут.",
+    "sections": [
+        {
+            "layout": "breadcrumbs",
+            "links": [
+                {
+                    "title": "Devirs",
+                    "url": "/",
+                    "style": "brand"
+                },
+                {
+                    "title": "Подробнее",
+                    "url": "/about",
+                    "style": "other"
+                }
+            ]
+        },
+        {
+            "layout": "sections.hero",
+            "title": "Подробнее о Devirs",
+            "description": "Это проект, который направлен на публикацию тезнических постов и проектов"
+        },
+        {
+            "layout": "sections.grid",
+            "title": "Основные направления",
+            "description": "Разрабатываю продукты, сайты, фреймворки и игры. Мой подход — логика, структура и эстетика в каждой детали.",
+            "items": [
+                {
+                    "layout": "banners.colored",
+                    "title": "Develop",
+                    "description": "Разработка",
+                    "color": "#D7EAFF",
+                    "image": "https://img.icons8.com/fluency-systems-regular/48/0285FF/developer.png"
+                },
+                {
+                    "layout": "banners.colored",
+                    "title": "Introduction",
+                    "description": "Внедрение",
+                    "color": "#FFE9E9",
+                    "image": "https://img.icons8.com/fluency-systems-regular/48/FF8E8E/internal.png"
+                },
+                {
+                    "layout": "banners.colored",
+                    "title": "Rework",
+                    "description": "Доработка",
+                    "color": "#E6E7FD",
+                    "image": "https://img.icons8.com/fluency-systems-regular/48/A5A2EC/work.png"
+                },
+                {
+                    "layout": "banners.colored",
+                    "title": "Support",
+                    "description": "Поддержка",
+                    "color": "#FFF1BF",
+                    "image": "https://img.icons8.com/fluency-systems-regular/48/FFCC00/safety-float-1.png"
+                }
+            ]
+        },
+        {
+            "layout": "sections.grid",
+            "title": "Технологический стек",
+            "description": "Инструментарий, объединяющий серверную и клиентскую разработку — я проектирую архитектуру, пишу чистый backend-код и создаю удобные интерфейсы",
+            "items": [
+                {
+                    "layout": "card",
+                    "title": "Backend",
+                    "description": "Создание любой архитектуры проекта",
+                    "note": "PHP, Laravel, REST API, JSON, XML, MVC, ООП, Composer, Artisan, Eloquent ORM, API integration, Cron, Queue"
+                },
+                {
+                    "layout": "card",
+                    "title": "Frontend",
+                    "description": "Адаптивная и компонентная разработка",
+                    "note": "SCSS, CSS3, HTML5, JavaScript, jQuery, Bootstrap, AJAX, Figma, UX/UI"
+                },
+                {
+                    "layout": "card",
+                    "title": "Devtools",
+                    "description": "Инструменты для оптимизации работы",
+                    "note": "Git, GitHub, Nginx, Docker, CI/CD, Trello, Jira, Postman, VS Code, PhpStorm"
+                }
+            ]
+        }
+    ]
+}

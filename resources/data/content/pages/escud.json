@@ -1,0 +1,42 @@
+{
+    "layout": "page",
+    "title": "ESCUD",
+    "description": "DESC",
+    "sections": [
+        {
+            "layout": "sections.hero",
+            "title": "Escud - контроль учета и журнал посещения",
+            "description": "Устройство для считывания пользователя и отправки информации об отметке по API",
+            "links": [
+                {
+                    "title": "Подробнее",
+                    "url": "/pages/escud",
+                    "style": "brand"
+                },
+                {
+                    "title": "Git",
+                    "url": "/about",
+                    "style": "other"
+                }
+            ]
+        },
+
+        {
+            "layout": "sections.default",
+            "title": "Escud - контроль учета и журнал посещения",
+            "description": "Устройство для считывания пользователя и отправки информации об отметке по API",
+            "links": [
+                {
+                    "title": "Обсужить в Telegram",
+                    "url": "/pages/escud",
+                    "style": "brand",
+                    "newtab": true
+                }
+            ],
+            "content": {
+                "layout":"banners.poster",
+                "image":"https://1sweb.ru/storage/images/baners/Frame 32.png"
+            }
+        }
+    ]
+}

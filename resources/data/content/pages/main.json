@@ -1,0 +1,199 @@
+{
+    "layout": "page",
+    "title": "Devirs — Мастерская разработчика",
+    "description": "Devirs — это личный проект, где идеи превращаются в продукты. Здесь встречаются инженерия, дизайн и вдохновение.",
+    "sections": [
+        {
+            "layout": "sections.hero",
+            "title": "Devirs — мастерская разработчика",
+            "description": "Творческое пространство, где рождаются продукты, решения и инструменты, создаваемые с идеей и любовью к деталям.",
+            "note": "Исследование технологий, разработка проектов, мысли о программировании и жизни — всё это часть Devirs.",
+            "image": "/storage/images/logos/devirs-256.png",
+            "links": [
+                {
+                    "title": "О проекте Devirs",
+                    "url": "/about",
+                    "style": "other"
+                }
+            ]
+        },
+        {
+            "layout": "sections.grid",
+            "title": "Проекты и разработки",
+            "description": "От концепции до рабочего продукта — здесь живут идеи, эксперименты и готовые решения.",
+            "items": [
+                {
+                    "layout": "card",
+                    "title": "Готовые сервисы",
+                    "description": "Практичные инструменты и решения, которые уже можно использовать в работе и жизни.",
+                    "icon": "https://img.icons8.com/doodle-line/60/service.png",
+                    "link": "/projects?type=Сервис"
+                },
+                {
+                    "layout": "card",
+                    "title": "Запущенные стартапы",
+                    "description": "Проекты в активной разработке, где идеи превращаются в что-то большее.",
+                    "icon": "https://img.icons8.com/doodle-line/60/rocket.png",
+                    "link": "/projects?type=Стартап"
+                },
+                {
+                    "layout": "card",
+                    "title": "Pet-проекты",
+                    "description": "Маленькие эксперименты, проверка гипотез, личные находки и любопытные идеи.",
+                    "icon": "https://img.icons8.com/doodle-line/60/robotic-dog.png",
+                    "link": "/projects?type=Pet"
+                },
+                {
+                    "layout": "card",
+                    "title": "Идеи и концепции",
+                    "description": "То, что пока существует только на бумаге, но уже ждёт своего часа.",
+                    "icon": "https://img.icons8.com/doodle-line/60/idea.png",
+                    "link": "/projects?type=Идея"
+                }
+            ],
+            "links": [
+                {
+                    "title": "Все проекты",
+                    "url": "/projects",
+                    "style": "brand"
+                },
+                {
+                    "title": "Предложить идею",
+                    "url": "/feedback",
+                    "style": "second"
+                }
+            ]
+        },
+        {
+            "layout": "sections.default",
+            "title": "Готовность к сотрудничеству",
+            "description": "Если вам нужна разработка, внедрение или техническое сопровождение — обсудим задачу и найдём подходящее решение.",
+            "content": {
+                "layout": "banners.poster",
+                "image": "https://dnlmarket.ru/upload/iblock/034/0349be4882e771516ae5a9eb2ebf1010.jpg"
+            },
+            "links": [
+                {
+                    "title": "Обсудить проект",
+                    "url": "/contact",
+                    "style": "other"
+                }
+            ]
+        },
+        {
+            "layout": "sections.grid",
+            "title": "Статьи и заметки",
+            "description": "Мысли, наблюдения и открытия, рождающиеся в процессе работы. Без воды, по делу и от души.",
+            "items": [
+                {
+                    "layout": "card",
+                    "title": "Алгоритмы и подходы",
+                    "description": "Как по минимальным данным оценить трудозатраты и сложность задач.",
+                    "image": "https://dnlmarket.ru/upload/iblock/034/0349be4882e771516ae5a9eb2ebf1010.jpg"
+                },
+                {
+                    "layout": "card",
+                    "title": "Разработчикам и дизайнерам",
+                    "description": "Как использовать числовые последовательности для создания устойчивых решений.",
+                    "image": "https://dnlmarket.ru/upload/iblock/301/301878a70bf813b5334be2ef0c9f89bb.jpg"
+                },
+                {
+                    "layout": "card",
+                    "title": "Гармония интерфейсов",
+                    "description": "О простом правиле скруглений, которое делает интерфейсы визуально чище.",
+                    "image": "https://dnlmarket.ru/upload/iblock/7a0/7a0cb0521e2f695cc0913ae428088695.jpg"
+                },
+                {
+                    "layout": "card",
+                    "title": "Поддержка и сообщество",
+                    "description": "Как работает поддержка и чем может помочь сообщество Devirs.",
+                    "image": "https://dnlmarket.ru/upload/iblock/97d/97d7a7670bec825ef5fba83a37c5b045.jpg"
+                }
+            ],
+            "links": [
+                {
+                    "title": "Перейти в блог",
+                    "url": "/articles",
+                    "style": "other"
+                }
+            ]
+        },
+        {
+            "layout": "sections.default",
+            "title": "Партнёрство и сотрудничество",
+            "description": "Если вы хотите предложить идею, проект или просто обменяться опытом — давайте обсудим возможности.",
+            "links": [
+                {
+                    "title": "Предложить проект",
+                    "url": "/contact",
+                    "style": "second"
+                },
+                {
+                    "title": "Стать партнёром",
+                    "url": "/contact",
+                    "style": "other"
+                }
+            ],
+            "content": {
+                "layout": "banners.poster",
+                "image": "https://dnlmarket.ru/upload/iblock/301/301878a70bf813b5334be2ef0c9f89bb.jpg"
+            }
+        },
+        {
+            "layout": "sections.grid",
+            "title": "База знаний",
+            "description": "Короткие, точные и понятные заметки по языкам, инструментам и технологиям.",
+            "items": [
+                {
+                    "layout": "card",
+                    "title": "Для новичков",
+                    "description": "Основы командной строки, Git и веб-разработки.",
+                    "color": "#D7EAFF",
+                    "icon": "https://img.icons8.com/doodle-line/60/graduation-cap.png"
+                },
+                {
+                    "layout": "card",
+                    "title": "Шпаргалки",
+                    "description": "Решения на каждый день — от Docker до Laravel.",
+                    "color": "#FFE9E9",
+                    "icon": "https://img.icons8.com/doodle-line/60/create-new.png"
+                },
+                {
+                    "layout": "card",
+                    "title": "Архив знаний",
+                    "description": "Подборка редких материалов, наблюдений и находок.",
+                    "color": "#E6E7FD",
+                    "icon": "https://img.icons8.com/doodle-line/60/certificate.png"
+                }
+            ],
+            "links": [
+                {
+                    "title": "Открыть базу знаний",
+                    "url": "/notes",
+                    "style": "other"
+                }
+            ]
+        },
+        {
+            "layout": "sections.default",
+            "title": "Поддержка проекта",
+            "description": "Если вам близка философия Devirs — вы можете поддержать развитие проектов, внести идею или просто оставить отзыв.",
+            "links": [
+                {
+                    "title": "Фонд развития",
+                    "url": "/support",
+                    "style": "brand"
+                },
+                {
+                    "title": "Оставить отзыв",
+                    "url": "/feedback",
+                    "style": "second"
+                }
+            ],
+            "content": {
+                "layout": "banners.poster",
+                "image": "https://img.icons8.com/doodle-line/256/trust.png"
+            }
+        }
+    ]
+}
